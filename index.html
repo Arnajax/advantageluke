@@ -11,15 +11,15 @@
   <style>
     /* ===== CSS VARIABLES ===== */
     :root {
-      --bg:           #0b0b0b;
-      --surface:      #1e1e1e;
-      --dark:         #141414;
-      --accent:       #1f8c3b;
-      --accent-hover: #27a849;
-      --accent-dark:  #155e28;
+      --bg:           #0a1628;
+      --surface:      #0f1f3d;
+      --dark:         #071020;
+      --accent:       #c8f542;
+      --accent-hover: #d8ff55;
+      --accent-dark:  #9abe2e;
       --text:         #ffffff;
-      --text-muted:   #888888;
-      --text-sub:     #cccccc;
+      --text-muted:   #7a8fa8;
+      --text-sub:     #b8cce0;
       --wa:           #25D366;
       --border:       rgba(255,255,255,0.08);
     }
@@ -54,7 +54,7 @@
       align-items: center;
       justify-content: space-between;
       padding: 0 60px;
-      background: rgba(11,11,11,.92);
+      background: rgba(10,22,40,.95);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
@@ -89,7 +89,7 @@
 
     .btn-nav {
       background: var(--accent);
-      color: #fff;
+      color: #0a1628;
       padding: 9px 20px;
       border-radius: 6px;
       font-family: 'Barlow Condensed', sans-serif;
@@ -133,7 +133,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: linear-gradient(to right, var(--bg) 36%, rgba(11,11,11,.6) 60%, transparent 80%);
+      background: linear-gradient(to right, var(--bg) 36%, rgba(10,22,40,.6) 60%, transparent 80%);
       pointer-events: none;
       z-index: 1;
     }
@@ -148,9 +148,9 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(31,140,59,.12);
-      border: 1px solid rgba(31,140,59,.35);
-      color: var(--accent-hover);
+      background: rgba(200,245,66,.1);
+      border: 1px solid rgba(200,245,66,.35);
+      color: var(--accent);
       padding: 6px 14px;
       border-radius: 999px;
       font-family: 'Barlow Condensed', sans-serif;
@@ -216,7 +216,7 @@
       text-transform: uppercase;
       transition: background .2s, transform .2s;
     }
-    .btn-wa:hover { background: #1eb953; transform: translateY(-2px); }
+    .btn-wa:hover { background: #1dbc4a; transform: translateY(-2px); }
 
     .btn-ghost {
       display: inline-flex;
@@ -282,19 +282,19 @@
 
     .hcard-front {
       z-index: 2;
-      transform: rotate(5deg) translateX(-36px);
+      transform: rotate(5deg) translateX(-80px);
     }
     .hcard-back {
       z-index: 1;
-      transform: rotate(-8deg) translateX(36px);
+      transform: rotate(-8deg) translateX(80px);
     }
     .hcard-front:hover {
-      transform: rotate(9deg) translateX(-36px) translateY(-14px);
-      box-shadow: 0 44px 80px rgba(0,0,0,.8), 0 12px 32px rgba(31,140,59,.22);
+      transform: rotate(9deg) translateX(-80px) translateY(-14px);
+      box-shadow: 0 44px 80px rgba(0,0,0,.8), 0 12px 32px rgba(200,245,66,.25);
     }
     .hcard-back:hover {
-      transform: rotate(-12deg) translateX(36px) translateY(-14px);
-      box-shadow: 0 44px 80px rgba(0,0,0,.8), 0 12px 32px rgba(31,140,59,.18);
+      transform: rotate(-12deg) translateX(80px) translateY(-14px);
+      box-shadow: 0 44px 80px rgba(0,0,0,.8), 0 12px 32px rgba(200,245,66,.18);
     }
 
     /* ===== STATS BAR ===== */
@@ -335,7 +335,7 @@
     .services-strip {
       display: grid;
       grid-template-columns: repeat(4,1fr);
-      background: var(--accent-dark);
+      background: #0d1e3a;
     }
 
     .service-item {
@@ -371,9 +371,9 @@
 
     .section-chip {
       display: inline-block;
-      background: rgba(31,140,59,.12);
-      border: 1px solid rgba(31,140,59,.35);
-      color: var(--accent-hover);
+      background: rgba(200,245,66,.1);
+      border: 1px solid rgba(200,245,66,.35);
+      color: var(--accent);
       padding: 4px 12px;
       border-radius: 999px;
       font-family: 'Barlow Condensed', sans-serif;
@@ -443,12 +443,12 @@
     }
     .photo-blob-1 {
       width: 300px; height: 300px;
-      background: rgba(31,140,59,.22);
+      background: rgba(200,245,66,.22);
       top: 30px; left: 10px;
     }
     .photo-blob-2 {
       width: 200px; height: 200px;
-      background: rgba(31,140,59,.14);
+      background: rgba(200,245,66,.14);
       bottom: 50px; right: 10px;
     }
 
@@ -471,7 +471,7 @@
       font-family: 'Barlow Condensed', sans-serif;
       font-weight: 900;
       font-size: 80px;
-      color: rgba(31,140,59,.45);
+      color: rgba(200,245,66,.45);
       letter-spacing: 6px;
       line-height: 1;
     }
@@ -520,7 +520,7 @@
       left: 50%;
       transform: translateX(-50%);
       background: var(--accent);
-      color: #fff;
+      color: #0a1628;
       font-family: 'Barlow Condensed', sans-serif;
       font-weight: 700;
       font-size: 12px;
@@ -598,7 +598,7 @@
     }
     .price-card.featured .btn-price {
       background: var(--accent);
-      color: #fff;
+      color: #0a1628;
       border-color: var(--accent);
     }
     .price-card.featured .btn-price:hover {
@@ -644,8 +644,8 @@
     }
     .contact-card-icon {
       width: 46px; height: 46px;
-      background: rgba(31,140,59,.1);
-      border: 1px solid rgba(31,140,59,.22);
+      background: rgba(200,245,66,.1);
+      border: 1px solid rgba(200,245,66,.22);
       border-radius: 10px;
       display: flex;
       align-items: center;
@@ -686,7 +686,7 @@
       box-shadow: 0 8px 36px rgba(37,211,102,.25);
     }
     .btn-wa-large:hover {
-      background: #1eb953;
+      background: #1dbc4a;
       transform: translateY(-3px);
       box-shadow: 0 14px 44px rgba(37,211,102,.35);
     }
@@ -816,15 +816,15 @@
       <!-- BACK card: tennis court -->
       <div class="hcard hcard-back">
         <img
-          src="https://media.architecturaldigest.com/photos/5b4faf367bb97350b21a1bbc/16:9/w_2560%2Cc_limit/Wimbledon%2520Centre%2520Court%2520GettyImages-178481224.jpg"
-          alt="Wimbledon Centre Court"
+          src="https://data2.nssmag.com/images/galleries/41080/nss-sports_best_tennis_court_7.jpg"
+          alt="Tennis Court"
           onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=600&q=80'">
         <div class="hcard-label">Wimbledon · Centre Court</div>
       </div>
       <!-- FRONT card: Federer -->
       <div class="hcard hcard-front">
         <img
-          src="https://cdn.britannica.com/93/157193-050-3A1D2B8E/Roger-Federer-2012.jpg"
+          src="https://cdn.britannica.com/57/183257-050-0BA11B4B/Roger-Federer-2012.jpg"
           alt="Roger Federer"
           onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?w=600&q=80'">
         <div class="hcard-label">Roger Federer · Legende</div>
@@ -1032,7 +1032,7 @@
     <div class="contact-cards">
       <div class="contact-card">
         <div class="contact-card-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f8c3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c8f542" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <rect x="2" y="4" width="20" height="16" rx="2"/>
             <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
           </svg>
@@ -1043,7 +1043,7 @@
 
       <div class="contact-card">
         <div class="contact-card-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f8c3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c8f542" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
             <circle cx="12" cy="10" r="3"/>
           </svg>
@@ -1054,7 +1054,7 @@
 
       <div class="contact-card">
         <div class="contact-card-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f8c3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c8f542" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
             <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
             <path d="M4 22h16"/>
